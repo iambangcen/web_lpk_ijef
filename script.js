@@ -16,7 +16,7 @@ let isLoaded = false;
 window.addEventListener('load', () => {
   isLoaded = true;
   // Berikan sedikit jeda (misal 600ms) agar terjemahan data-i18n sempat dieksekusi di balik layar preloader
-  setTimeout(hidePreloader, 600); 
+  setTimeout(hidePreloader, 600);
 });
 
 setTimeout(() => {
@@ -59,7 +59,7 @@ function switchProgram(programId, event) {
 // 3. DOM CONTENT LOADED UTAMA
 // ==========================================================================
 document.addEventListener('DOMContentLoaded', () => {
-  
+
   // A. ELEMEN NAVIGASI & MOBILE SIDEBAR MENU
   const menuToggle = document.querySelector('.menu-toggle');
   const closeBtn = document.querySelector('.close-btn');
@@ -271,8 +271,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const runOdometer = (el) => {
       const target = parseInt(el.getAttribute("data-target"), 10);
       const suffix = el.getAttribute("data-suffix") || "";
-      const duration = 2000; 
-      const frameRate = 30;  
+      const duration = 2000;
+      const frameRate = 30;
       const totalFrames = Math.round((duration / 1000) * frameRate);
       let frame = 0;
 
@@ -294,7 +294,7 @@ document.addEventListener('DOMContentLoaded', () => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           runOdometer(entry.target);
-          observerInstance.unobserve(entry.target); 
+          observerInstance.unobserve(entry.target);
         }
       });
     }, { threshold: 0.5 });
@@ -304,7 +304,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   // FETCH DAN RENDER GOOGLE REVIEWS & METADATA (RATING & TOTAL REVIEW ASLI)
-  fetch('reviews.json')
+  fetch(`reviews.json?t=${Date.now()}`, { cache: 'no-store' })
     .then(response => {
       if (!response.ok) {
         throw new Error("File reviews.json tidak ditemukan atau kosong.");
@@ -316,17 +316,20 @@ document.addEventListener('DOMContentLoaded', () => {
       const ratingScoreEl = document.getElementById('google-rating-score');
       const totalReviewsEl = document.getElementById('google-total-reviews');
 
-      if (ratingScoreEl && data.rating) {
-        ratingScoreEl.textContent = data.rating;
+      if (ratingScoreEl && data.rating !== undefined && data.rating !== null) {
+        const numericRating = Number(data.rating);
+        ratingScoreEl.textContent = Number.isFinite(numericRating)
+          ? numericRating.toFixed(1)
+          : String(data.rating);
       }
-      if (totalReviewsEl && data.totalReviews) {
+      if (totalReviewsEl && data.totalReviews !== undefined && data.totalReviews !== null) {
         totalReviewsEl.textContent = data.totalReviews;
       }
 
       // 2. Render Daftar Kartu Ulasan
       const container = document.getElementById('reviews-container');
       if (!container) return;
-      
+
       container.innerHTML = ''; // Kosongkan kontainer
 
       let reviewsArray = [];
@@ -344,7 +347,10 @@ document.addEventListener('DOMContentLoaded', () => {
       reviewsArray.slice(0, 10).forEach(review => {
         const authorName = review.author || 'Pengguna Google';
         const initial = authorName.charAt(0).toUpperCase();
-        
+        const reviewText = review.text && String(review.text).trim()
+          ? String(review.text).trim()
+          : 'Memberikan ulasan bintang 5 di Google.';
+
         let photosHtml = '';
         if (review.photos && review.photos.length > 0) {
           photosHtml = '<div class="review-photos-grid" style="display: flex; gap: 8px; margin-top: 12px; overflow-x: auto;">';
@@ -367,7 +373,7 @@ document.addEventListener('DOMContentLoaded', () => {
               </div>
             </div>
           </div>
-          <p class="review-text">"${review.text}"</p>
+          <p class="review-text">"${reviewText}"</p>
           ${photosHtml}
         `;
         container.appendChild(reviewCard);
@@ -393,7 +399,7 @@ window.addEventListener("scroll", () => {
   if (window.scrollY > 20 && !hasScrolledArrow) {
     hasScrolledArrow = true;
     const statCards = document.querySelectorAll(".stat-card");
-    
+
     statCards.forEach(card => {
       card.classList.add("arrow-triggered");
     });
@@ -409,20 +415,20 @@ window.addEventListener('scroll', () => {
   if (!activeContent) return;
 
   const containers = activeContent.querySelectorAll('.timeline-container');
-  
+
   containers.forEach(container => {
     const progressBar = container.querySelector('.timeline-progress-bar');
     const timelineLine = container.querySelector('.timeline-line');
     const items = container.querySelectorAll('.timeline-item');
-    
+
     if (!progressBar || items.length === 0) return;
 
     const firstItem = items[0];
     const lastItem = items[items.length - 1];
-    
+
     const firstNum = firstItem.querySelector('.timeline-number');
     const lastNum = lastItem.querySelector('.timeline-number');
-    
+
     if (!firstNum || !lastNum) return;
 
     const windowHeight = window.innerHeight;
@@ -431,7 +437,7 @@ window.addEventListener('scroll', () => {
     if (containerRect.top < windowHeight && containerRect.bottom > 0) {
       const startY = firstNum.getBoundingClientRect().top + window.scrollY + 19;
       const endY = lastNum.getBoundingClientRect().top + window.scrollY + (lastNum.offsetHeight / 2);
-      
+
       const totalDistance = endY - startY;
       const currentScroll = window.scrollY + (windowHeight * 0.5);
 
