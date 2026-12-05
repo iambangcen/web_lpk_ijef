@@ -1,7 +1,16 @@
 {
   "rating": 5,
-  "totalReviews": 44,
+  "totalReviews": 45,
   "reviews": [
+    {
+      "author": "Aidil_Ijef Corp",
+      "rating": 5,
+      "time": "Baru-baru ini",
+      "text": "waktu pendidikan nyaa cepat, jarak beberapa bulan sudah bisa ujian jft ssw dengan kemampuan bahasa jepang yang baik. cara mengajar nyaa mudah di mengerti, 本当にありがとうございます🙏",
+      "photos": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLckzYtn9ia7WnXDSBnBTdA0SrmCQjQFoXYH3d9BZrNW2r-9iq-L0FCwiMb_H7QeRF2XYx5iAuyZQSV485k3fwPLol5ptVExqMtiaGGd_vyIcHFbA5YNEmX36cFvpdUblbAqC8wP0wlA10-9=k-no"
+      ]
+    },
     {
       "author": "ウランー Eka Febby",
       "rating": 5,
@@ -22,7 +31,7 @@
       "time": "14 hari yang lalu",
       "text": "Sangat senang dan bangga bisa jadi bagian dari lpk ijef 🫶🏻",
       "photos": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLeB_RT5rs0Py0jT56w3OomlJmJVmqGwMPkxT4xOc0UlqiEvvU3wDSoG0HqwbsEhp5kOPmizC8JvC5bTaSvCx7xS-wuJHwT0G827Q4nU0wqfJZzt65Xx1wLgdPImLLFaCK5G3RHCBdsBBK8C=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLeOXXYqZPOeUFCDrW8PUV9BTmSyAsxO-SdJUDi_34jgV5GNKtKfqmGuWBAGADTeNTv-is-4cACcr2vP-Cj__8Z_BRKJZrqKwmWHSyr7TNOuRt1LbDyCgqqbjmD31jQLzvU49y5pzX-uI8vV=k-no"
       ]
     },
     {
@@ -71,15 +80,6 @@
       "time": "2 bulan yang lalu",
       "text": "Terimakasih sensei dan staff sudah membantu saya... Subaragoi ( shubarashii dan sugoi ) memang sensei dan staffnya<br><br>Semoga bisa berkembang lagi<br>Ditunggu blusukannya sampai ke daerah indramayu",
       "photos": []
-    },
-    {
-      "author": "ハリム",
-      "rating": 5,
-      "time": "3 bulan yang lalu",
-      "text": "yattaa tanggal 31 berangkattt",
-      "photos": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLdrRPlwIpzA7-dVvHc5BQBG66YlaBj7IO1Y3Ys1o7hJNlJpHohdGZnzZP3YQSSLBEmXg-AP-bezDFn2GbeSSJxtPe4iIXe5hjtt4HtPtA-uDYNjSEF0390mvbTlWAkAsqVCfE8gQErgy9wa=k-no"
-      ]
     }
   ]
 }
