@@ -1,37 +1,28 @@
 {
   "rating": 5,
-  "totalReviews": 45,
+  "totalReviews": 44,
   "reviews": [
-    {
-      "author": "Aidil_Ijef Corp",
-      "rating": 5,
-      "time": "Kemarin",
-      "text": "waktu pendidikan nyaa cepat, jarak beberapa bulan sudah bisa ujian jft ssw dengan kemampuan bahasa jepang yang baik. cara mengajar nyaa mudah di mengerti, 本当にありがとうございます🙏",
-      "photos": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLckzYtn9ia7WnXDSBnBTdA0SrmCQjQFoXYH3d9BZrNW2r-9iq-L0FCwiMb_H7QeRF2XYx5iAuyZQSV485k3fwPLol5ptVExqMtiaGGd_vyIcHFbA5YNEmX36cFvpdUblbAqC8wP0wlA10-9=k-no"
-      ]
-    },
     {
       "author": "ウランー Eka Febby",
       "rating": 5,
-      "time": "8 hari yang lalu",
+      "time": "9 hari yang lalu",
       "text": "Mantep, saya udh mau berangkat ke Jepang",
       "photos": []
     },
     {
       "author": "Dinar Sartika",
       "rating": 5,
-      "time": "12 hari yang lalu",
+      "time": "13 hari yang lalu",
       "text": "",
       "photos": []
     },
     {
       "author": "Asti Setiasih",
       "rating": 5,
-      "time": "15 hari yang lalu",
+      "time": "16 hari yang lalu",
       "text": "Sangat senang dan bangga bisa jadi bagian dari lpk ijef 🫶🏻",
       "photos": [
-        "https://lh3.googleusercontent.com/grass-cs/AABkmLeOXXYqZPOeUFCDrW8PUV9BTmSyAsxO-SdJUDi_34jgV5GNKtKfqmGuWBAGADTeNTv-is-4cACcr2vP-Cj__8Z_BRKJZrqKwmWHSyr7TNOuRt1LbDyCgqqbjmD31jQLzvU49y5pzX-uI8vV=k-no"
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfGUz6AaO_a4u0EfFVWTvZd3FxjtUdCl3jqMQx2qIFmAUjq0LCX0TF5T_5xdvL_7oO2OrUo4lbiWd7JjafrxD_K64rmXeJLU44NQDXPjh3u9EPHJIoOQXkfj9ZNYr_2ypyDno3sQ8LZ2Zpb=k-no"
       ]
     },
     {
@@ -80,6 +71,15 @@
       "time": "2 bulan yang lalu",
       "text": "Terimakasih sensei dan staff sudah membantu saya... Subaragoi ( shubarashii dan sugoi ) memang sensei dan staffnya<br><br>Semoga bisa berkembang lagi<br>Ditunggu blusukannya sampai ke daerah indramayu",
       "photos": []
+    },
+    {
+      "author": "ハリム",
+      "rating": 5,
+      "time": "3 bulan yang lalu",
+      "text": "yattaa tanggal 31 berangkattt",
+      "photos": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLckiaK_3zYxgzT2jiwVOcx1y8crcOEDfgUPNQv-G6DMGN1gVP6An2SEyDNBll42T3BfQWJMrD0vi55NkBuxf008FH4HoinjZonEvsgqjvGxxrHyGZ6OdFRBAgoPlYZVn0X78dCEpjv928GO=k-no"
+      ]
     }
   ]
 }
